@@ -1,0 +1,10 @@
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\bin\Debug\An.gif
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\bin\Debug\gato1.gif
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\bin\Debug\RedSocial.exe.config
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\bin\Debug\RedSocial.exe
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\bin\Debug\RedSocial.pdb
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\obj\Debug\RedSocial.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\obj\Debug\RedSocial.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\obj\Debug\RedSocial.exe
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\obj\Debug\RedSocial.pdb
+C:\Users\USUARIO\Downloads\RedSocialFW9\RS2\obj\Debug\RedSocial.exe.config
